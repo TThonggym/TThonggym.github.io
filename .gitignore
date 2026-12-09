@@ -1,0 +1,7 @@
+node_modules/
+data/
+android/build/
+*.jks
+public/IronLab.apk
+.DS_Store
+Thumbs.db

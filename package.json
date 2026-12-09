@@ -1,0 +1,11 @@
+{
+  "name": "gym-coach-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-user Gym Guidance, Nutrition Calculator, and Workout Split Planner",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings --test test/*.test.js"
+  }
+}
