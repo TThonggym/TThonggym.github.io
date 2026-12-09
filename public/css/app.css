@@ -364,6 +364,11 @@ p {
   background: rgba(249, 115, 22, 0.88);
   color: #0b0f15;
 }
+.auth-card .alert-error {
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.28);
+  border-color: rgba(248, 113, 113, 0.6);
+}
 .auth-founder-banner {
   display: flex;
   align-items: center;
