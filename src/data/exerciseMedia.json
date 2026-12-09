@@ -1,0 +1,611 @@
+{
+ "barbell-bench-press": {
+  "sourceId": "Barbell_Bench_Press_-_Medium_Grip",
+  "images": [
+   "/media/exercises/barbell-bench-press/0.jpg",
+   "/media/exercises/barbell-bench-press/1.jpg"
+  ],
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "level": "beginner",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "incline-dumbbell-press": {
+  "sourceId": "Incline_Dumbbell_Press",
+  "images": [
+   "/media/exercises/incline-dumbbell-press/0.jpg",
+   "/media/exercises/incline-dumbbell-press/1.jpg"
+  ],
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "cable-chest-fly": {
+  "sourceId": "Cable_Crossover",
+  "images": [
+   "/media/exercises/cable-chest-fly/0.jpg",
+   "/media/exercises/cable-chest-fly/1.jpg"
+  ],
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders"
+  ],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "push-up": {
+  "sourceId": "Pushups",
+  "images": [
+   "/media/exercises/push-up/0.jpg",
+   "/media/exercises/push-up/1.jpg"
+  ],
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "level": "beginner",
+  "equipment": "body only",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "chest-dip": {
+  "sourceId": "Dips_-_Chest_Version",
+  "images": [
+   "/media/exercises/chest-dip/0.jpg",
+   "/media/exercises/chest-dip/1.jpg"
+  ],
+  "primaryMuscles": [
+   "chest"
+  ],
+  "secondaryMuscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "level": "intermediate",
+  "equipment": "other",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "pull-up": {
+  "sourceId": "Pullups",
+  "images": [
+   "/media/exercises/pull-up/0.jpg",
+   "/media/exercises/pull-up/1.jpg"
+  ],
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "middle back"
+  ],
+  "level": "beginner",
+  "equipment": "body only",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "lat-pulldown": {
+  "sourceId": "Wide-Grip_Lat_Pulldown",
+  "images": [
+   "/media/exercises/lat-pulldown/0.jpg",
+   "/media/exercises/lat-pulldown/1.jpg"
+  ],
+  "primaryMuscles": [
+   "lats"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "middle back",
+   "shoulders"
+  ],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "barbell-bent-over-row": {
+  "sourceId": "Bent_Over_Barbell_Row",
+  "images": [
+   "/media/exercises/barbell-bent-over-row/0.jpg",
+   "/media/exercises/barbell-bent-over-row/1.jpg"
+  ],
+  "primaryMuscles": [
+   "middle back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "shoulders"
+  ],
+  "level": "beginner",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "seated-cable-row": {
+  "sourceId": "Seated_Cable_Rows",
+  "images": [
+   "/media/exercises/seated-cable-row/0.jpg",
+   "/media/exercises/seated-cable-row/1.jpg"
+  ],
+  "primaryMuscles": [
+   "middle back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "shoulders"
+  ],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "one-arm-dumbbell-row": {
+  "sourceId": "One-Arm_Dumbbell_Row",
+  "images": [
+   "/media/exercises/one-arm-dumbbell-row/0.jpg",
+   "/media/exercises/one-arm-dumbbell-row/1.jpg"
+  ],
+  "primaryMuscles": [
+   "middle back"
+  ],
+  "secondaryMuscles": [
+   "biceps",
+   "lats",
+   "shoulders"
+  ],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "face-pull": {
+  "sourceId": "Face_Pull",
+  "images": [
+   "/media/exercises/face-pull/0.jpg",
+   "/media/exercises/face-pull/1.jpg"
+  ],
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "middle back"
+  ],
+  "level": "intermediate",
+  "equipment": "cable",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "overhead-barbell-press": {
+  "sourceId": "Standing_Military_Press",
+  "images": [
+   "/media/exercises/overhead-barbell-press/0.jpg",
+   "/media/exercises/overhead-barbell-press/1.jpg"
+  ],
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "level": "beginner",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "dumbbell-shoulder-press": {
+  "sourceId": "Dumbbell_Shoulder_Press",
+  "images": [
+   "/media/exercises/dumbbell-shoulder-press/0.jpg",
+   "/media/exercises/dumbbell-shoulder-press/1.jpg"
+  ],
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [
+   "triceps"
+  ],
+  "level": "intermediate",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "dumbbell-lateral-raise": {
+  "sourceId": "Side_Lateral_Raise",
+  "images": [
+   "/media/exercises/dumbbell-lateral-raise/0.jpg",
+   "/media/exercises/dumbbell-lateral-raise/1.jpg"
+  ],
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "reverse-pec-deck": {
+  "sourceId": "Reverse_Flyes",
+  "images": [
+   "/media/exercises/reverse-pec-deck/0.jpg",
+   "/media/exercises/reverse-pec-deck/1.jpg"
+  ],
+  "primaryMuscles": [
+   "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "barbell-bicep-curl": {
+  "sourceId": "Barbell_Curl",
+  "images": [
+   "/media/exercises/barbell-bicep-curl/0.jpg",
+   "/media/exercises/barbell-bicep-curl/1.jpg"
+  ],
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [
+   "forearms"
+  ],
+  "level": "beginner",
+  "equipment": "barbell",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "incline-dumbbell-curl": {
+  "sourceId": "Incline_Dumbbell_Curl",
+  "images": [
+   "/media/exercises/incline-dumbbell-curl/0.jpg",
+   "/media/exercises/incline-dumbbell-curl/1.jpg"
+  ],
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "hammer-curl": {
+  "sourceId": "Hammer_Curls",
+  "images": [
+   "/media/exercises/hammer-curl/0.jpg",
+   "/media/exercises/hammer-curl/1.jpg"
+  ],
+  "primaryMuscles": [
+   "biceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "cable-tricep-pushdown": {
+  "sourceId": "Triceps_Pushdown",
+  "images": [
+   "/media/exercises/cable-tricep-pushdown/0.jpg",
+   "/media/exercises/cable-tricep-pushdown/1.jpg"
+  ],
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "overhead-tricep-extension": {
+  "sourceId": "Cable_Rope_Overhead_Triceps_Extension",
+  "images": [
+   "/media/exercises/overhead-tricep-extension/0.jpg",
+   "/media/exercises/overhead-tricep-extension/1.jpg"
+  ],
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "barbell-back-squat": {
+  "sourceId": "Barbell_Full_Squat",
+  "images": [
+   "/media/exercises/barbell-back-squat/0.jpg",
+   "/media/exercises/barbell-back-squat/1.jpg"
+  ],
+  "primaryMuscles": [
+   "quadriceps"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes",
+   "hamstrings",
+   "lower back"
+  ],
+  "level": "intermediate",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "leg-press": {
+  "sourceId": "Leg_Press",
+  "images": [
+   "/media/exercises/leg-press/0.jpg",
+   "/media/exercises/leg-press/1.jpg"
+  ],
+  "primaryMuscles": [
+   "quadriceps"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes",
+   "hamstrings"
+  ],
+  "level": "beginner",
+  "equipment": "machine",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "bulgarian-split-squat": {
+  "sourceId": "Split_Squat_with_Dumbbells",
+  "images": [
+   "/media/exercises/bulgarian-split-squat/0.jpg",
+   "/media/exercises/bulgarian-split-squat/1.jpg"
+  ],
+  "primaryMuscles": [
+   "quadriceps"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "leg-extension": {
+  "sourceId": "Leg_Extensions",
+  "images": [
+   "/media/exercises/leg-extension/0.jpg",
+   "/media/exercises/leg-extension/1.jpg"
+  ],
+  "primaryMuscles": [
+   "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "romanian-deadlift": {
+  "sourceId": "Romanian_Deadlift",
+  "images": [
+   "/media/exercises/romanian-deadlift/0.jpg",
+   "/media/exercises/romanian-deadlift/1.jpg"
+  ],
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes",
+   "lower back"
+  ],
+  "level": "intermediate",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "lying-leg-curl": {
+  "sourceId": "Lying_Leg_Curls",
+  "images": [
+   "/media/exercises/lying-leg-curl/0.jpg",
+   "/media/exercises/lying-leg-curl/1.jpg"
+  ],
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "barbell-hip-thrust": {
+  "sourceId": "Barbell_Hip_Thrust",
+  "images": [
+   "/media/exercises/barbell-hip-thrust/0.jpg",
+   "/media/exercises/barbell-hip-thrust/1.jpg"
+  ],
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "hamstrings"
+  ],
+  "level": "intermediate",
+  "equipment": "barbell",
+  "mechanic": "compound",
+  "force": "push"
+ },
+ "standing-calf-raise": {
+  "sourceId": "Standing_Calf_Raises",
+  "images": [
+   "/media/exercises/standing-calf-raise/0.jpg",
+   "/media/exercises/standing-calf-raise/1.jpg"
+  ],
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "machine",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "hanging-leg-raise": {
+  "sourceId": "Hanging_Leg_Raise",
+  "images": [
+   "/media/exercises/hanging-leg-raise/0.jpg",
+   "/media/exercises/hanging-leg-raise/1.jpg"
+  ],
+  "primaryMuscles": [
+   "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "level": "expert",
+  "equipment": "body only",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "cable-crunch": {
+  "sourceId": "Cable_Crunch",
+  "images": [
+   "/media/exercises/cable-crunch/0.jpg",
+   "/media/exercises/cable-crunch/1.jpg"
+  ],
+  "primaryMuscles": [
+   "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "cable",
+  "mechanic": "isolation",
+  "force": "pull"
+ },
+ "plank": {
+  "sourceId": "Plank",
+  "images": [
+   "/media/exercises/plank/0.jpg",
+   "/media/exercises/plank/1.jpg"
+  ],
+  "primaryMuscles": [
+   "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "body only",
+  "mechanic": "isolation",
+  "force": "static"
+ },
+ "dumbbell-rdl": {
+  "sourceId": "Stiff-Legged_Dumbbell_Deadlift",
+  "images": [
+   "/media/exercises/dumbbell-rdl/0.jpg",
+   "/media/exercises/dumbbell-rdl/1.jpg"
+  ],
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "glutes",
+   "lower back"
+  ],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "compound",
+  "force": "pull"
+ },
+ "dumbbell-tricep-extension": {
+  "sourceId": "Seated_Triceps_Press",
+  "images": [
+   "/media/exercises/dumbbell-tricep-extension/0.jpg",
+   "/media/exercises/dumbbell-tricep-extension/1.jpg"
+  ],
+  "primaryMuscles": [
+   "triceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "beginner",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "bodyweight-split-squat": {
+  "sourceId": "Split_Squats",
+  "images": [
+   "/media/exercises/bodyweight-split-squat/0.jpg",
+   "/media/exercises/bodyweight-split-squat/1.jpg"
+  ],
+  "primaryMuscles": [
+   "hamstrings"
+  ],
+  "secondaryMuscles": [
+   "calves",
+   "glutes",
+   "quadriceps"
+  ],
+  "level": "intermediate",
+  "equipment": null,
+  "mechanic": null,
+  "force": "push"
+ },
+ "single-leg-glute-bridge": {
+  "sourceId": "Single_Leg_Glute_Bridge",
+  "images": [
+   "/media/exercises/single-leg-glute-bridge/0.jpg",
+   "/media/exercises/single-leg-glute-bridge/1.jpg"
+  ],
+  "primaryMuscles": [
+   "glutes"
+  ],
+  "secondaryMuscles": [
+   "hamstrings"
+  ],
+  "level": "beginner",
+  "equipment": "body only",
+  "mechanic": "isolation",
+  "force": "push"
+ },
+ "single-leg-calf-raise": {
+  "sourceId": "Calf_Raise_On_A_Dumbbell",
+  "images": [
+   "/media/exercises/single-leg-calf-raise/0.jpg",
+   "/media/exercises/single-leg-calf-raise/1.jpg"
+  ],
+  "primaryMuscles": [
+   "calves"
+  ],
+  "secondaryMuscles": [],
+  "level": "intermediate",
+  "equipment": "dumbbell",
+  "mechanic": "isolation",
+  "force": "push"
+ }
+}
