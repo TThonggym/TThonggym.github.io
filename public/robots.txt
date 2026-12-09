@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://24521721-cpu.github.io/sitemap.xml
+Sitemap: https://tthonggym.github.io/sitemap.xml
